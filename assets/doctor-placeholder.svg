@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="560" viewBox="0 0 480 560" role="img" aria-label="Doctor photo placeholder">
+  <rect width="480" height="560" fill="#eef5f4"/>
+  <rect x="16" y="16" width="448" height="528" rx="16" fill="none" stroke="#9ec4c0" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="240" cy="200" r="78" fill="#c7dfdc"/>
+  <path d="M108 424c0-74 59-128 132-128s132 54 132 128" fill="#c7dfdc"/>
+  <rect x="76" y="456" width="328" height="46" rx="8" fill="#0b6e69" opacity="0.1"/>
+  <text x="240" y="485" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="600" fill="#084f4c">[DOCTOR PHOTO PLACEHOLDER]</text>
+  <text x="240" y="518" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4a6361">Replace assets/doctor-placeholder.svg</text>
+</svg>

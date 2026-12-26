@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://[your-clinic-domain.example]/index.html</loc></url>
+  <url><loc>https://[your-clinic-domain.example]/rate-card.html</loc></url>
+  <url><loc>https://[your-clinic-domain.example]/services.html</loc></url>
+  <url><loc>https://[your-clinic-domain.example]/registration.html</loc></url>
+  <url><loc>https://[your-clinic-domain.example]/patient-rights.html</loc></url>
+  <url><loc>https://[your-clinic-domain.example]/contact.html</loc></url>
+  <url><loc>https://[your-clinic-domain.example]/privacy-policy.html</loc></url>
+</urlset>
